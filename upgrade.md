@@ -2326,7 +2326,7 @@ Make sure to set property beforehand or to call `SetOwn*` / `SetupOwn*` methods 
 
 <h3><a id="upgrade_occt770_opengl">OpenGL functions</a></h3>
 
-Applications extending OCCT 3D Viewer and calling OpenGL functions directly (like @c @::glEnable(), e.g. using global namespace) might be affected by changes in `OpenGl_GlFunctions.hxx`.
+Applications extending OCCT 3D Viewer and calling OpenGL functions directly (like `@::glEnable()`, e.g. using global namespace) might be affected by changes in `OpenGl_GlFunctions.hxx`.
 This header, as well as `OpenGl_GlCore20.hxx` and similar, no more include system OpenGL / OpenGL ES headers to define function table.
 Application code calling OpenGL functions directly should be changed to either use `OpenGl_Context::core11fwd` (as designed)
 or to include system OpenGL headers in advance (with help of `OpenGl_GlNative.hxx`).
