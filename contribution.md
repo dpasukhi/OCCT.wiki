@@ -2,8 +2,8 @@
 
 This chapter contains the detailed information about contribution procedure:
 
-* [Contribution Workflow](contribution_workflow.md)
-* [Git Guide](git_guide.md)
-* [Coding Rules](coding_rules.md)
-* [Tests](tests.md)
-* [Documentation](documentation.md)
+* [Contribution Workflow](contribution_workflow)
+* [Git Guide](git_guide)
+* [Coding Rules](coding_rules)
+* [Tests](tests)
+* [Documentation](documentation)
