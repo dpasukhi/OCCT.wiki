@@ -1,8 +1,6 @@
 ﻿<h1><a id="mainpage" class="anchor">Introduction</a></h1>
 
-@htmlonly<center>@endhtmlonly 
 <img src="images/occt_logo.png" alt="">
-@htmlonly</center>@endhtmlonly
 
 Welcome to Open CASCADE Technology (OCCT), a software development platform 
 providing services for 3D surface and solid modeling, CAD data exchange, and 
@@ -10,10 +8,8 @@ visualization. Most of OCCT functionality is available in the form of C++
 libraries. OCCT can be best applied in development of software dealing with 3D 
 modeling (CAD), manufacturing / measuring (CAM) or numerical simulation (CAE).
 
-@htmlonly<center>@endhtmlonly
 https://www.opencascade.com
 <img src="images/occ_logo.png" alt="">
-@htmlonly</center>@endhtmlonly
 
 <h2><a id="intro_overview">Overview</a></h2>
 
