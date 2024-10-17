@@ -2,17 +2,17 @@
 
 OCCT User Guides are organized by OCCT modules:
 
-* @subpage occt_user_guides__foundation_classes "Foundation Classes"
-* @subpage occt_user_guides__modeling_data "Modeling Data"
-* @subpage occt_user_guides__modeling_algos "Modeling Algorithms"
-* @subpage occt_user_guides__mesh "Mesh"
-* @subpage occt_user_guides__shape_healing "Shape Healing"
-* @subpage occt_user_guides__visualization "Visualization"
-* @subpage occt_user_guides__vis "VTK Integration Services"
-* @subpage occt_user_guides__iges "IGES Translator"
-* @subpage occt_user_guides__step "STEP Translator"
-* @subpage occt_user_guides__xde "Extended Data Exchange (XDE)"
-* @subpage occt_user_guides__de_wrapper "Data Exchange Wrapper (DE Wrapper)"
-* @subpage occt_user_guides__ocaf "Open CASCADE Application Framework (OCAF)"
-* @subpage occt_user_guides__test_harness "DRAW Test Harness"
-* @subpage occt_user_guides__inspector "Inspector"
+* [Foundation Classes](foundation_classes.md)
+* [Modeling Data](modeling_data.md)
+* [Modeling Algorithms](modeling_algos.md)
+* [Mesh](mesh.md)
+* [Shape Healing](shape_healing.md)
+* [Visualization](visualization.md)
+* [VTK Integration Services](vis.md)
+* [IGES Translator](iges.md)
+* [STEP Translator](step.md)
+* [Extended Data Exchange (XDE)](xde.md)
+* [Data Exchange Wrapper (DE Wrapper)](de_wrapper.md)
+* [Open CASCADE Application Framework (OCAF)](ocaf.md)
+* [DRAW Test Harness](draw_test_harness.md)
+* [Inspector](inspector.md)

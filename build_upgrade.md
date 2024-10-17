@@ -2,8 +2,8 @@
 
 This chapter contains the detailed information about building, debugging and upgrade procedures:
 
-* @subpage build_upgrade__building_occt
-* @subpage build_upgrade_building_3rdparty
-* @subpage build_upgrade__building_documentation
-* @subpage occt__debug
-* @subpage occt__upgrade
+* [Building OCCT](building_occt.md)
+* [Building Third-Party Libraries](building_3rdparty.md)
+* [Building Documentation](building_documentation.md)
+* [Debug](debug.md)
+* [Upgrade](upgrade.md)

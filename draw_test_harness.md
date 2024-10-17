@@ -1299,7 +1299,7 @@ See also: [pick](#occt_draw_4_1_11) command.
 <h4><a id="occt_draw_4_2_1">vinit</a></h4>
 
 Syntax:
-https://github.com/Open-Cascade-SAS/OCCT/blob/83b4e3f988ddade40ae429623b5952959fe80fb5/src/ViewerTest/ViewerTest_ViewerCommands.cxx#L14121C3-L14144C19
+@snippet ViewerTest_ViewerCommands.cxx vinit
 
 <h4><a id="occt_draw_4_2_2">vhelp</a></h4>
 
