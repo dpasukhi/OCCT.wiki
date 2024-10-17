@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__visualization" class="anchor">Visualization   </a></h1>
+# Visualization    <a id="occt_user_guides__visualization" class="anchor"></a>
 
 <h2><a id="occt_visu_1">Introduction</a></h2>
 

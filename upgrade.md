@@ -1,4 +1,4 @@
-<h1><a id="occt__upgrade" class="anchor">Upgrade from older OCCT versions </a></h1>
+# Upgrade from older OCCT versions  <a id="occt__upgrade" class="anchor"></a>
 
 <h2><a id="upgrade_intro">Introduction</a></h2>
 

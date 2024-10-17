@@ -1,4 +1,4 @@
-<h1><a id="occt_public_license" class="anchor">License</a></h1>
+# License <a id="occt_public_license" class="anchor"></a>
 
 Open CASCADE Technology is available under GNU Lesser General Public License 
 (LGPL) version 2.1 with additional exception.

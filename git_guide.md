@@ -1,4 +1,4 @@
-<h1><a id="occt_contribution__git_guide" class="anchor">Guide to installing and using Git for OCCT development</a></h1>
+# Guide to installing and using Git for OCCT development <a id="occt_contribution__git_guide" class="anchor"></a>
 
 <h2><a id="occt_gitguide_1">Overview</a></h2>
 

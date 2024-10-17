@@ -1,4 +1,4 @@
-﻿<h1><a id="contribution" class="anchor">Contribution</a></h1>
+﻿# Contribution <a id="contribution" class="anchor"></a>
 
 This chapter contains the detailed information about contribution procedure:
 

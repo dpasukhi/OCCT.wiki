@@ -1,4 +1,4 @@
-<h1><a id="occt_contribution__documentation" class="anchor"> Documentation System</a></h1>
+#  Documentation System <a id="occt_contribution__documentation" class="anchor"></a>
 
 <h2><a id="OCCT_DM_SECTION_1">Introduction</a></h2>
 
@@ -167,7 +167,7 @@ http://www.stack.nl/~dimitri/doxygen/manual
 A document file in *.md format must start with a proper header defining a caption and a unique tag.
 
 ```
-<h1><a id="contribution__documentation" class="anchor">Documentation System</a></h1>
+# Documentation System <a id="contribution__documentation" class="anchor"></a>
 ```
 
 The document structure is formed by sections that must be defined consistently.

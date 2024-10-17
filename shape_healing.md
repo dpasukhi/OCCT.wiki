@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__shape_healing" class="anchor">Shape Healing </a></h1>
+# Shape Healing  <a id="occt_user_guides__shape_healing" class="anchor"></a>
 
 <h2><a id="occt_shg_1">Overview</a></h2>
 

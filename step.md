@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__step" class="anchor">STEP Translator </a></h1>
+# STEP Translator  <a id="occt_user_guides__step" class="anchor"></a>
 
 <h2><a id="occt_step_1">Introduction</a></h2>
 

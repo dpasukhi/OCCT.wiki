@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__iges" class="anchor">IGES Translator </a></h1>
+# IGES Translator  <a id="occt_user_guides__iges" class="anchor"></a>
 
 <h2><a id="occt_iges_1">Introduction</a></h2>
 

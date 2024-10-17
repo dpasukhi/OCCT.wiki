@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__ocaf" class="anchor">OCAF </a></h1>
+# OCAF  <a id="occt_user_guides__ocaf" class="anchor"></a>
 
 <h2><a id="occt_ocaf_1">Introduction</a></h2>
 

@@ -1,4 +1,4 @@
-<h1><a id="specification__boolean_operations" class="anchor">Boolean Operations</a></h1>
+# Boolean Operations <a id="specification__boolean_operations" class="anchor"></a>
 
 <h2><a id="specification__boolean_1">Introduction</a></h2>
 

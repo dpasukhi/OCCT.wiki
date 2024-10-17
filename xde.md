@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__xde" class="anchor">Extended Data Exchange (XDE) </a></h1>
+# Extended Data Exchange (XDE)  <a id="occt_user_guides__xde" class="anchor"></a>
 
 <h2><a id="occt_xde_1">Introduction</a></h2>
 

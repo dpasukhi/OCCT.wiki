@@ -1,4 +1,4 @@
-﻿<h1><a id="build_upgrade__building_documentation" class="anchor">Build Documentation</a></h1>
+﻿# Build Documentation <a id="build_upgrade__building_documentation" class="anchor"></a>
 
 To generate HTML documentation from sources contained in *dox* subdirectory, 
 you need to have Tcl and Doxygen 1.8.5 (or above) installed on your system.

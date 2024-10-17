@@ -1,4 +1,4 @@
-﻿<h1><a id="samples__ocaf" class="anchor">OCAF: Usage Tutorial</a></h1>
+﻿# OCAF: Usage Tutorial <a id="samples__ocaf" class="anchor"></a>
 
 ## Getting Started
 

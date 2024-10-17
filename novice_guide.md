@@ -1,4 +1,4 @@
-<h1><a id="samples__novice_guide" class="anchor">Novice Guide</a></h1>
+# Novice Guide <a id="samples__novice_guide" class="anchor"></a>
 
 <h2><a id="diffs">Modeling with OCCT: Key differences</a></h2>
 

@@ -1,4 +1,4 @@
-<h1><a id="user_guides" class="anchor">User Guides</a></h1>
+# User Guides <a id="user_guides" class="anchor"></a>
 
 OCCT User Guides are organized by OCCT modules:
 

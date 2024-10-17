@@ -1,4 +1,4 @@
-<h1><a id="occt__tutorial" class="anchor">Modeling: Bottle Tutorial</a></h1>
+# Modeling: Bottle Tutorial <a id="occt__tutorial" class="anchor"></a>
 
 <h2><a id="sec1">Overview </a></h2>
 

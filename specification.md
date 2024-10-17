@@ -1,4 +1,4 @@
-<h1><a id="specification" class="anchor">Specifications</a></h1>
+# Specifications <a id="specification" class="anchor"></a>
 
 This chapter contains the detailed specifications information:
 

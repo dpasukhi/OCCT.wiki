@@ -1,4 +1,4 @@
-<h1><a id="occt_contribution__coding_rules" class="anchor">Coding Rules</a></h1>
+# Coding Rules <a id="occt_contribution__coding_rules" class="anchor"></a>
 
 <h2><a id="occt_coding_rules_1">Introduction</a></h2>
 

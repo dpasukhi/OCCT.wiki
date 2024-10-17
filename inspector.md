@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__inspector" class="anchor">Inspector </a></h1>
+# Inspector  <a id="occt_user_guides__inspector" class="anchor"></a>
 
 <h2><a id="occt_inspector_1">Introduction</a></h2>
 

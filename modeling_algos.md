@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__modeling_algos" class="anchor">Modeling Algorithms </a></h1>
+# Modeling Algorithms  <a id="occt_user_guides__modeling_algos" class="anchor"></a>
 
 <h2><a id="occt_modalg_1">Introduction</a></h2>
 

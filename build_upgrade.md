@@ -1,4 +1,4 @@
-﻿<h1><a id="build_upgrade" class="anchor">Build, Debug and Upgrade</a></h1>
+﻿# Build, Debug and Upgrade <a id="build_upgrade" class="anchor"></a>
 
 This chapter contains the detailed information about building, debugging and upgrade procedures:
 

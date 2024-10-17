@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__foundation_classes" class="anchor">Foundation Classes </a></h1>
+# Foundation Classes  <a id="occt_user_guides__foundation_classes" class="anchor"></a>
 
 <h2><a id="occt_fcug_1">Introduction</a></h2>
 

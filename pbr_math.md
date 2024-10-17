@@ -1,4 +1,4 @@
-<h1><a id="specification__pbr_math" class="anchor">PBR math (rasterization)</a></h1>
+# PBR math (rasterization) <a id="specification__pbr_math" class="anchor"></a>
 <h2><a id="pbr_preface">Preface</a></h2>
 
 **Empirical** illumination models like **Phong reflection model** have been used in real-time graphics for a long time due to their simplicity, convincing look and affordable performance.

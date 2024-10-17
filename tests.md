@@ -1,4 +1,4 @@
-<h1><a id="occt_contribution__tests" class="anchor"> Automated Testing System </a></h1>
+#  Automated Testing System  <a id="occt_contribution__tests" class="anchor"></a>
 
 <h2><a id="testmanual_intro">Introduction</a></h2>
 

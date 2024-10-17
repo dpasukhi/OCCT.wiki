@@ -1,4 +1,4 @@
-<h1><a id="specification__brep_format" class="anchor">BRep Format</a></h1>
+# BRep Format <a id="specification__brep_format" class="anchor"></a>
 
 <h2><a id="specification__brep_format_1">Introduction</a></h2>
 

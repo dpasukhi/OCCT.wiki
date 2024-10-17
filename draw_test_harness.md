@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__test_harness" class="anchor">Draw Test Harness </a></h1>
+# Draw Test Harness  <a id="occt_user_guides__test_harness" class="anchor"></a>
  
 <h2><a id="occt_draw_1">Introduction</a></h2>
 

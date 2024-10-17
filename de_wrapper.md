@@ -1,4 +1,4 @@
-<h1><a id="occt_user_guides__de_wrapper" class="anchor">Data Exchange Wrapper (DE_Wrapper) </a></h1>
+# Data Exchange Wrapper (DE_Wrapper)  <a id="occt_user_guides__de_wrapper" class="anchor"></a>
 
 <h2><a id="occt_de_wrapper_1">Introduction</a></h2>
 

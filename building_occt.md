@@ -1,4 +1,4 @@
-<h1><a id="build_upgrade__building_occt" class="anchor">Build OCCT</a></h1>
+# Build OCCT <a id="build_upgrade__building_occt" class="anchor"></a>
 
 Before building OCCT, make sure to have all required third-party libraries installed.
 The list of required libraries depends on what OCCT modules will be used, and your preferences.
