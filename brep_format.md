@@ -1,7 +1,5 @@
 <h1><a id="specification__brep_format" class="anchor">BRep Format</a></h1>
 
-@tableofcontents
-
 <h2><a id="specification__brep_format_1">Introduction</a></h2>
 
   BREP format is used to store 3D models and allows to store a model which consists 

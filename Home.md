@@ -1,7 +1,5 @@
 ﻿<h1><a id="mainpage" class="anchor">Introduction</a></h1>
 
-@tableofcontents
-
 @htmlonly<center>@endhtmlonly 
 <img src="images/occt_logo.png" alt="">
 @htmlonly</center>@endhtmlonly

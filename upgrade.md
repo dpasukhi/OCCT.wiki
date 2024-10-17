@@ -1,7 +1,5 @@
 <h1><a id="occt__upgrade" class="anchor">Upgrade from older OCCT versions </a></h1>
 
-@tableofcontents
-
 <h2><a id="upgrade_intro">Introduction</a></h2>
 
 This document provides technical details on changes made in particular versions of OCCT. It can help to upgrade user applications based on previous versions of OCCT to newer ones.

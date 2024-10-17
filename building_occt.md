@@ -1,7 +1,5 @@
 <h1><a id="build_upgrade__building_occt" class="anchor">Build OCCT</a></h1>
 
-@tableofcontents
-
 Before building OCCT, make sure to have all required third-party libraries installed.
 The list of required libraries depends on what OCCT modules will be used, and your preferences.
 The typical minimum is **FreeType** (necessary for Visualization) and **Tcl/Tk** (for DRAW).

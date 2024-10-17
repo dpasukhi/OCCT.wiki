@@ -1,7 +1,5 @@
 <h1><a id="occt_contribution__coding_rules" class="anchor">Coding Rules</a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_coding_rules_1">Introduction</a></h2>
 
 The purpose of this document is to define a common programming style for Open CASCADE Technology.

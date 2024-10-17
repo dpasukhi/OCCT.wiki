@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__foundation_classes" class="anchor">Foundation Classes </a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_fcug_1">Introduction</a></h2>
 
 This manual explains how to use Open CASCADE Technology (**OCCT**) Foundation Classes.

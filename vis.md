@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__vis" class="anchor"> VTK Integration Services (VIS) </a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_vis_1">Introduction</a></h2>
 VIS component provides adaptation functionality for visualization of OCCT topological shapes by means of VTK library. This User’s Guide describes how to apply VIS classes in application dealing with 3D visualization based on VTK library.
 

@@ -1,7 +1,5 @@
 <h1><a id="occt_contribution__tests" class="anchor"> Automated Testing System </a></h1>
 
-@tableofcontents
-
 <h2><a id="testmanual_intro">Introduction</a></h2>
 
 This document provides OCCT developers and contributors with an overview and practical guidelines for work with OCCT automatic testing system.

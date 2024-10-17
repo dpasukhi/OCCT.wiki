@@ -1,7 +1,5 @@
 <h1><a id="samples__novice_guide" class="anchor">Novice Guide</a></h1>
 
-@tableofcontents
-
 <h2><a id="diffs">Modeling with OCCT: Key differences</a></h2>
 
 Open CASCADE Technology (OCCT) is an object-oriented C++ framework designed for rapid production of sophisticated CAD/CAM/CAE applications.

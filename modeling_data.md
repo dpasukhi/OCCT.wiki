@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__modeling_data" class="anchor">Modeling Data</a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_modat_0">Introduction</a></h2>
 
 Modeling Data supplies data structures to represent 2D and 3D geometric models. 

@@ -1,7 +1,5 @@
 <h1><a id="occt__tutorial" class="anchor">Modeling: Bottle Tutorial</a></h1>
 
-@tableofcontents
-
 <h2><a id="sec1">Overview </a></h2>
 
 

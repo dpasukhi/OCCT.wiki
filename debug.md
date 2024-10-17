@@ -1,7 +1,5 @@
 <h1><a id="occt__debug" class="anchor">Debugging tools and hints</a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_debug_intro">Introduction</a></h2>
 
 This manual describes facilities included in OCCT to support debugging, and provides some hints for more efficient debug.

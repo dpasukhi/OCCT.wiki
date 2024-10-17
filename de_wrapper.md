@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__de_wrapper" class="anchor">Data Exchange Wrapper (DE_Wrapper) </a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_de_wrapper_1">Introduction</a></h2>
 
 This guide explains how to use the **Data Exchange Wrapper** (DE Wrapper).

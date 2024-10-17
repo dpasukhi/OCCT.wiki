@@ -1,7 +1,5 @@
 <h1><a id="specification__boolean_operations" class="anchor">Boolean Operations</a></h1>
 
-@tableofcontents
-
 <h2><a id="specification__boolean_1">Introduction</a></h2>
 
 Boolean operations are used to create new shapes from the combinations of two groups of shapes.

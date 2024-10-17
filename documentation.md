@@ -1,7 +1,5 @@
 <h1><a id="occt_contribution__documentation" class="anchor"> Documentation System</a></h1>
 
-@tableofcontents
-
 <h2><a id="OCCT_DM_SECTION_1">Introduction</a></h2>
 
 OCCT documentation is provided in several forms:

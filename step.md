@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__step" class="anchor">STEP Translator </a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_step_1">Introduction</a></h2>
 
 STEP is more and more widely used to exchange data between various software, involved in CAD, PDM, Analysis, etc... STEP is far more than an "exchange standard" : it provides a technology and a set of methodologies to describe the data to exchange in a modular and upgradeable way. Regarding OCCT, this mostly applies to CAD data but it is not a limitation, other kinds of data for specific applications can be addressed too.

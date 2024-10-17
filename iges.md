@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__iges" class="anchor">IGES Translator </a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_iges_1">Introduction</a></h2>
 
 The IGES interface reads IGES files and translates them to Open CASCADE Technology models. The interface is able to translate one entity, a group of entities or a whole file. Before beginning a translation, you can set a range of parameters to manage the translation process. If you like, you can also check file consistency before translation. The IGES interface also translates OCCT models to IGES files. 

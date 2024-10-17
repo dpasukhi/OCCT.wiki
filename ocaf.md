@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__ocaf" class="anchor">OCAF </a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_ocaf_1">Introduction</a></h2>
 
 This manual explains how to use the Open CASCADE Application Framework (OCAF).

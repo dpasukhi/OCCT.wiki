@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__mesh" class="anchor">Mesh</a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_modalg_11_1">Mesh presentations</a></h2>
 
 In addition to support of exact geometrical representation of 3D objects Open CASCADE Technology provides functionality to work with tessellated  representations of objects in form of meshes.

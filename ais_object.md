@@ -1,7 +1,5 @@
 ﻿<h1><a id="tutorials__ais_object" class="anchor">AIS: Custom Presentation</a></h1>
 
-@tableofcontents
-
 <h2><a id="intro">Getting Started</a></h2>
 
 OCCT provides a strong set of built-in Interactive Objects for rapid application development,

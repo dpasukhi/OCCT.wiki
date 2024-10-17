@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__modeling_algos" class="anchor">Modeling Algorithms </a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_modalg_1">Introduction</a></h2>
 
 This manual explains how  to use the Modeling Algorithms. It provides basic documentation on modeling  algorithms.

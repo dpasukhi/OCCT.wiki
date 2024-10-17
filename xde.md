@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__xde" class="anchor">Extended Data Exchange (XDE) </a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_xde_1">Introduction</a></h2>
 
 This manual explains how to use the **eXtended Data Exchange** (XDE).

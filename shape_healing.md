@@ -1,7 +1,5 @@
 <h1><a id="occt_user_guides__shape_healing" class="anchor">Shape Healing </a></h1>
 
-@tableofcontents
-
 <h2><a id="occt_shg_1">Overview</a></h2>
 
 <h3><a id="occt_shg_1_1">Introduction</a></h3>
