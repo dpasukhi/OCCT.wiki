@@ -1,4 +1,4 @@
-﻿<h1><a id="mainpage" class="anchor">Introduction</a></h1>
+﻿# Introduction <a id="mainpage" class="anchor"></a>
 
 <img src="images/occt_logo.png" alt="">
 
