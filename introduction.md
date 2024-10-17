@@ -3,7 +3,7 @@
 @tableofcontents
 
 @htmlonly<center>@endhtmlonly 
-<img src="../resources/occt_logo.png" alt="">
+<img src="images/occt_logo.png" alt="">
 @htmlonly</center>@endhtmlonly
 
 Welcome to Open CASCADE Technology (OCCT), a software development platform 
@@ -14,7 +14,7 @@ modeling (CAD), manufacturing / measuring (CAM) or numerical simulation (CAE).
 
 @htmlonly<center>@endhtmlonly
 https://www.opencascade.com
-<img src="../resources/occ_logo.png" alt="">
+<img src="images/occ_logo.png" alt="">
 @htmlonly</center>@endhtmlonly
 
 <h2><a id="intro_overview">Overview</a></h2>

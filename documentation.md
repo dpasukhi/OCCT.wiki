@@ -117,7 +117,7 @@ The MarkDown files have a <i>*.md</i> extension and are based on rules described
 
 <h3><a id="OCCT_DM_SECTION_3_2">Directory Structure</a></h3>
 
-<img src="/images/documentation_folders.png" alt="" witdth="160">
+<img src="images/documentation_folders.png" alt="" witdth="160">
 
 Each document has its own folder if there are any images used in it. These images are stored in *images* subfolder.
 
