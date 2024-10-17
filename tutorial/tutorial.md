@@ -17,7 +17,7 @@ From a programming standpoint, Open CASCADE Technology is designed to enhance yo
 
 To illustrate the use of classes provided in the 3D geometric modeling toolkits, you will create a bottle as shown:
 
-<img src="images/tutorial_image001.png" alt="" width="240" height=350px>
+<img src="../images/tutorial_image001.png" onerror="this.onerror=null; this.src='images/tutorial_image001.png';" alt="" width="240" height=350px>
 
 In the tutorial we will create, step-by-step, a function that will model a bottle as shown above. You will find the complete source code of this tutorial, including the very function *MakeBottle* in the distribution of Open CASCADE Technology. The function body is provided in the file samples/qt/Tutorial/src/MakeBottle.cxx.
 
