@@ -17,7 +17,7 @@ From a programming standpoint, Open CASCADE Technology is designed to enhance yo
 
 To illustrate the use of classes provided in the 3D geometric modeling toolkits, you will create a bottle as shown:
 
-<img src="images/tutorial_image001.png" alt="" width="240"> height=350px
+<img src="images/tutorial_image001.png" alt="" width="240" height=350px>
 
 In the tutorial we will create, step-by-step, a function that will model a bottle as shown above. You will find the complete source code of this tutorial, including the very function *MakeBottle* in the distribution of Open CASCADE Technology. The function body is provided in the file samples/qt/Tutorial/src/MakeBottle.cxx.
 
@@ -33,7 +33,7 @@ We first define the bottle specifications as follows:
 
 In addition, we decide that the bottle's profile (base) will be centered on the origin of the global Cartesian coordinate system.
 
-<img src="images/tutorial_image002.png" alt="" width="240"> height=350px
+<img src="images/tutorial_image002.png" alt="" width="240" height=350px>
 
 This modeling requires four steps:
 
@@ -259,7 +259,7 @@ To compute the main body of the bottle, you need to create a solid shape. The si
 | Face   | Solid              |
 | Shell  | Compound of Solids |
 
-<img src="images/tutorial_image007.png" alt="" width="240"> height=350px
+<img src="images/tutorial_image007.png" alt="" width="240" height=350px>
 
 Your current profile is a wire. Referring to the Shape/Generates table, you need to compute a face out of its wire to generate a solid.
 To create a face, use the *BRepBuilderAPI_MakeFace* class. As previously explained, a face is a part of a surface bounded by a closed wire. Generally, *BRepBuilderAPI_MakeFace* computes a face out of a surface and one or more wires.
@@ -296,7 +296,7 @@ For our purposes, we will specify that fillets must be:
   * applied on all edges of the shape
   * have a radius of *myThickness* / 12
 
-<img src="images/tutorial_image008.png" alt="" width="240"> height=350px
+<img src="images/tutorial_image008.png" alt="" width="240" height=350px>
 
 To apply fillets on the edges of a shape, you use the *BRepFilletAPI_MakeFillet* class. This class is normally used as follows:
 
@@ -352,7 +352,7 @@ Once this is done, you perform the last step of the procedure by asking for the 
 
 To add a neck to the bottle, you will create a cylinder and fuse it to the body. The cylinder is to be positioned on the top face of the body with a radius of *myThickness* / 4. and a height of *myHeight* / 10.
 
-<img src="images/tutorial_image009.png" alt="" width="240"> height=350px
+<img src="images/tutorial_image009.png" alt="" width="240" height=350px>
 
 To position the cylinder, you need to define a coordinate system with the *gp_Ax2* class defining a right-handed coordinate system from a point and two directions - the main (Z) axis direction and the X direction (the Y direction is computed from these two).
 To align the neck with the center of the top face, being in the global coordinate system (0, 0, *myHeight*), with its normal on the global Z axis, your local coordinate system can be defined as follows:
@@ -394,7 +394,7 @@ In Open CASCADE Technology, a hollowed solid is called a *Thick* *Solid* and is 
   * Create a parallel wall W2 from W1 at a distance D. If D is positive, W2 will be outside the initial solid, otherwise it will be inside.
   * Compute a solid from the two walls W1 and W2.
 
-<img src="images/tutorial_image010.png" alt="" width="240"> height=350px
+<img src="images/tutorial_image010.png" alt="" width="240" height=350px>
     
 To compute a thick solid, you create an instance of the *BRepOffsetAPI_MakeThickSolid* class by giving the following information:
     
@@ -696,7 +696,7 @@ You are almost done building the bottle. Use the *TopoDS_Compound* and *BRep_Bui
 
 Congratulations! Your bottle is complete. Here is the result snapshot of the Tutorial application:
 
-<img src="images/tutorial_image019.png" alt="" width="320"> height=450px
+<img src="images/tutorial_image019.png" alt="" width="320" height=450px>
 
 We hope that this tutorial has provided you with a feel for the industrial strength power of Open CASCADE Technology.
 If you want to know more and develop major projects using Open CASCADE Technology, we invite you to study our training, support, and consulting services on our site at https://www.opencascade.com/content/technology-support. Our professional services can maximize the power of your Open CASCADE Technology applications.
