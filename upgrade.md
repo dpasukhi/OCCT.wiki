@@ -363,21 +363,21 @@ For that, start *DRAWEXE* and perform the following commands:
 
   * To convert <i>*.std</i> and <i>*.sgd</i> file formats to binary format <i>*.cbf</i> (The created document should be in *BinOcaf* format instead of *MDTV-Standard*):
 
-  @code
+  ```
   Draw[]> pload ALL
   Draw[]> Open [path to *.std or *.sgd file] Doc
   Draw[]> Format Doc BinOcaf
   Draw[]> SaveAs Doc [path to the new file]
-  @endcode
+  ```
 
   * To convert <i>*.dxc</i> file format to binary format <i>*.xbf</i> (The created document should be in *BinXCAF* format instead of *MDTV-XCAF*):
 
-  @code
+  ```
   Draw[]> pload ALL
   Draw[]> XOpen [path to *.dxc file] Doc
   Draw[]> Format Doc BinXCAF
   Draw[]> XSave Doc [path to the new file]
-  @endcode
+  ```
 
 On Windows, it is necessary to replace back slashes in the file path by  direct slashes or pairs of back slashes.
 
@@ -1967,7 +1967,7 @@ See documentation of the class Message_ProgressIndicator for more details and im
 of Draw_ProgressIndicator for an example.
 
 Let's take a look onto typical algorithm using an old API:
-@code
+```
 class MyAlgo
 {
 public:
@@ -2007,7 +2007,7 @@ private:
 Handle(Message_ProgressIndicator) aProgress = new MyProgress();
 MyAlgo anAlgo;
 anAlgo.Perform ("FileName", aProgress);
-@endcode
+```
 
 The following guidance can be used to update such code:
 - Replace `const Handle(Message_ProgressIndicator)&` with `const Message_ProgressRange&` 
@@ -2032,7 +2032,7 @@ The following guidance can be used to update such code:
 
 Take a look onto ported code and compare with code above to see differences:
 
-@code
+```
 class MyAlgo
 {
 public:
@@ -2069,7 +2069,7 @@ public:
 Handle(Message_ProgressIndicator) aProgress = new MyProgress();
 MyAlgo anAlgo;
 anAlgo.Perform ("FileName", aProgress->Start());
-@endcode
+```
 
 <h3><a id="upgrade_750_message_messenger">Message_Messenger interface change</a></h3>
 

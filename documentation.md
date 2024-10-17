@@ -360,7 +360,7 @@ which will produce:
 int func(int a,int b) { return a*b; }
 ~~~
 
-Smaller code blocks can be inserted by wrapping with tags <i>\@code</i> and <i>\@endcode</i>.
+Smaller code blocks can be inserted by wrapping with tags <i>\```</i> and <i>\```</i>.
 
 Verbatim content (same as code but without syntax highlighting) can be inserted by wrapping with tags <i>\@verbatim</i> and <i>\@endverbatim</i>.
 
@@ -385,11 +385,11 @@ To insert a reference to a website, it is sufficient to write an URL.
 For example: http://en.wikipedia.org
 
 To insert a reference to a document or its subsection, use command <i>\@ref</i> followed by the document or section tag name.
-For instance, @code [Link](#OCCT_DM_SECTION_A) @endcode will be rendered as [Link](#OCCT_DM_SECTION_A).
+For instance, ``` [Link](#OCCT_DM_SECTION_A) ``` will be rendered as [Link](#OCCT_DM_SECTION_A).
 
 Note that links between documents will not work in PDF output if each document is generated independently.
 Hence it is recommended to add a name of the referenced section after the tag name in the <i>\@ref</i> command (in quotes): this will guarantee that the reference is recognizable for the reader even if the cross-link is not instantiated. 
-For instance: @code [Geometry Utilities](#occt_modat_1) @endcode will be rendered as [Geometry Utilities](#occt_modat_1).
+For instance: ``` [Geometry Utilities](#occt_modat_1) ``` will be rendered as [Geometry Utilities](#occt_modat_1).
 
 <h3><a id="OCCT_DM_SECTION_A_7">Images</a></h3>
 

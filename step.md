@@ -1351,13 +1351,13 @@ Second parameter of the stepread command defines the name of the loaded shape.
 
 During the STEP translation, a map of correspondence between STEP entities and OCCT shapes is created. 
 
-To get information on the result of translation of a given STEP entity use the command @code Draw:> tpent #*.@endcode 
+To get information on the result of translation of a given STEP entity use the command ``` Draw:> tpent #*.``` 
 
-To create an OCCT shape, corresponding to a STEP entity, use the command @code Draw:> tpdraw #*. @endcode 
+To create an OCCT shape, corresponding to a STEP entity, use the command ``` Draw:> tpdraw #*. ``` 
 
-To get the number of a STEP entity, corresponding to an OCCT shape, use the command @code Draw:> fromshape <shape_name>. @endcode 
+To get the number of a STEP entity, corresponding to an OCCT shape, use the command ``` Draw:> fromshape <shape_name>. ``` 
 
-To clear the map of correspondences between STEP entities and OCCT shapes use the command @code Draw:> tpclear. @endcode
+To clear the map of correspondences between STEP entities and OCCT shapes use the command ``` Draw:> tpclear. ```
  
 <h3><a id="occt_step_6_4">Analyzing the transferred data </a></h3>
 
@@ -1386,9 +1386,9 @@ There is a set of special objects, which can be used to operate with a loaded mo
 * Selection Filters -- allow selecting subsets of entities of the loaded model;
 * Counter -- calculates some statistics on the model data.
 
-A list of these objects defined in the current session can be printed in DRAW by command @code Draw:> listitems. @endcode 
+A list of these objects defined in the current session can be printed in DRAW by command ``` Draw:> listitems. ``` 
 
-Command @code Draw:> givelist <selection_name> @endcode prints a list of a subset of loaded entities defined by the <i>\<selection\></i> argument: 
+Command ``` Draw:> givelist <selection_name> ``` prints a list of a subset of loaded entities defined by the <i>\<selection\></i> argument: 
 
 * *xst-model-all* all entities of the model;
 * *xst-model-roots* all roots;

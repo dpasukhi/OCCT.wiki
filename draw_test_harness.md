@@ -8203,7 +8203,7 @@ Example:
  8 : VERTEX { }
 ~~~~
 
-@code 0 : SOLID { 1 } @endcode has the following meaning:
+``` 0 : SOLID { 1 } ``` has the following meaning:
 * *0* -- index in the DS;
 * *SOLID* -- type of the shape;
 * <i>{ 1 }</i> -- a DS index of the successors.

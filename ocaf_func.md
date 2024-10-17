@@ -114,8 +114,8 @@ To automatically erase the nail from the viewer and the data  tree it is enough 
   The function of the cone is independent. The functions of the cylinders depend on the cone function. 
   The nail function depends on the  results of all functions:  
 
-@image html ocaf_functionmechanism_wp_image005.png "A graph of dependencies between functions"
-@image latex ocaf_functionmechanism_wp_image005.png "A graph of dependencies between functions"
+![A graph of dependencies between functions](images/ocaf_functionmechanism_wp_image005.png)
+![A graph of dependencies between functions](images/ocaf_functionmechanism_wp_image005.png)
 
   Computation of the model starts with the cone function, then the long cylinder, 
   after that the header cylinder and, finally, the result is generated  by the nail function at the end of function chain.  
