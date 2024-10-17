@@ -304,7 +304,7 @@ Pave *PVi* on curve *C* is a structure containing the vertex *Vi* and correspond
 
 <img src="images/operations_image011.svg" alt="Paves" width="340">
 
-Two paves *PV1* and *PV2* on the same curve *C* can be compared using the parameter value @code PV1 > PV2 if t1 > t2 @endcode  
+Two paves *PV1* and *PV2* on the same curve *C* can be compared using the parameter value ``` PV1 > PV2 if t1 > t2 ```
 
 The usage of paves allows binding of the vertex to the curve (or any structure that contains a curve: edge, intersection curve).
 

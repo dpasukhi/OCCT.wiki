@@ -336,11 +336,11 @@ When compiling code that uses OCCT with GCC and CLang compilers, it is necessary
 Legacy persistence for shapes and OCAF data based on *Storage_Schema* (toolkits *TKPShape*, *TKPLCAF*, *TKPCAF*, *TKShapeShcema, TLStdLSchema, TKStdSchema*, and *TKXCAFSchema*) has been removed in OCCT 7.0.0.
 The applications that used these data persistence tools need to be updated to use other persistence mechanisms.
 
-@note For compatibility with previous versions, the possibility to read standard OCAF data (*TKLCAF* and *TKCAF*) from  files stored in the old format is preserved (toolkits *TKStdL* and *TKStd*).
+> **Note:** For compatibility with previous versions, the possibility to read standard OCAF data (*TKLCAF* and *TKCAF*) from files stored in the old format is preserved (toolkits *TKStdL* and *TKStd*).
 
 The existing data files in standard formats can be converted using OCCT 6.9.1 or a previous version, as follows.
 
-@note Reading / writing custom files capability from OCCT 6.9.1 is restored in OCCT 7.2.0. See details in [Link](#upgrade_720_persistence) section.
+> **Note:** Reading / writing custom files capability from OCCT 6.9.1 is restored in OCCT 7.2.0. See details in [Link](#upgrade_720_persistence) section.
 
 #### CSFDB files
 
@@ -423,10 +423,10 @@ The upgrade tool performs the following changes in the code.
 DEFINE_STANDARD_RTTI(Class) -> DEFINE_STANDARD_RTTIEXT(Class, Base)
 ~~~~
 
-   @note If macro *DEFINE_STANDARD_RTTI* with two arguments (used in intermediate development versions of OCCT 7.0) is found, the script will convert it to either *DEFINE_STANDARD_RTTIEXT* or *DEFINE_STANDARD_RTTI_INLINE*. 
-   The former case is used if current file is header and source file with the same name is found in the same folder. 
-   In this case, macro *IMPLEMENT_STANDARD_RTTI* is injected in the corresponding source file.
-   The latter variant defines all methods for RTTI as inline, and does not require *IMPLEMENT_STANDARD_RTTIEXT* macro. 
+> **Note:** If macro *DEFINE_STANDARD_RTTI* with two arguments (used in intermediate development versions of OCCT 7.0) is found, the script will convert it to either *DEFINE_STANDARD_RTTIEXT* or *DEFINE_STANDARD_RTTI_INLINE*. 
+> The former case is used if current file is header and source file with the same name is found in the same folder. 
+> In this case, macro *IMPLEMENT_STANDARD_RTTI* is injected in the corresponding source file.
+> The latter variant defines all methods for RTTI as inline, and does not require *IMPLEMENT_STANDARD_RTTIEXT* macro.
 
 2. Replaces forward declarations of collection classes previously generated from CDL generics (defined in *TCollection* package) by inclusion of the corresponding header:
 ~~~~{.cpp}
@@ -478,9 +478,7 @@ Namespace::Handle(Class) -> Handle(Namespace::Class)
 
 11. Removes uses of obsolete macros *IMPLEMENT_DOWNCAST* and *IMPLEMENT_STANDARD_*..., except *IMPLEMENT_STANDARD_RTTIEXT*.
 
-    @note If you plan to keep compatibility of your code with older versions of OCCT, add option <i>-compat</i> to avoid this change. See also [Link](#upgrade_occt700_cdl_compat).
-
-.
+> **Note:** If you plan to keep compatibility of your code with older versions of OCCT, add option *-compat* to avoid this change. See also [Link](#upgrade_occt700_cdl_compat).
 
 As long as the upgrade routine runs, some information messages are sent to the standard output. 
 In some cases the warnings or errors like the following may appear:
@@ -2326,7 +2324,7 @@ Make sure to set property beforehand or to call `SetOwn*` / `SetupOwn*` methods 
 
 <h3><a id="upgrade_occt770_opengl">OpenGL functions</a></h3>
 
-Applications extending OCCT 3D Viewer and calling OpenGL functions directly (like `@::glEnable()`, e.g. using global namespace) might be affected by changes in `OpenGl_GlFunctions.hxx`.
+Applications extending OCCT 3D Viewer and calling OpenGL functions directly (like `::glEnable()`, e.g. using global namespace) might be affected by changes in `OpenGl_GlFunctions.hxx`.
 This header, as well as `OpenGl_GlCore20.hxx` and similar, no more include system OpenGL / OpenGL ES headers to define function table.
 Application code calling OpenGL functions directly should be changed to either use `OpenGl_Context::core11fwd` (as designed)
 or to include system OpenGL headers in advance (with help of `OpenGl_GlNative.hxx`).

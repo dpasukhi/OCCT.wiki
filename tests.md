@@ -20,8 +20,8 @@ The tests are organized in three levels:
   
 See [Test Groups](#testmanual_5_1) chapter for the current list of available test groups and grids.
 
-@note Many tests involve data files (typically CAD models) which are located separately and (except a few) are not included with OCCT code. 
-These tests will be skipped if data files are not available.
+> **Note:** Many tests involve data files (typically CAD models) which are located separately and (except a few) are not included with OCCT code. 
+> These tests will be skipped if data files are not available.
 
 <h3><a id="testmanual_1_2">Intended Use of Automatic Tests</a></h3>
 

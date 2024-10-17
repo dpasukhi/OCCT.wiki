@@ -52,15 +52,14 @@ If the GUI tool is used, run this tool without additional arguments and after th
 
 <img src="images/cmake_image001.png" alt="">
 
-@note Each configuration of the project should be built in its own directory.
-When building multiple configurations it is suggested to indicate in the name of build directories the system, bitness and compiler (e.g., <i>d:/occt/build/win32-vc10</i>).
+> **Note:** Each configuration of the project should be built in its own directory. When building multiple configurations it is suggested to indicate in the name of build directories the system, bitness and compiler (e.g., <i>d:/occt/build/win32-vc10</i>).
 
 Once the source and build directories are selected, "Configure" button should be pressed in order to start manual configuration process.
 It begins with selection of a target configurator. It is "Visual Studio 10 2010 Win64" in our example.
 
 <img src="images/cmake_image002.png" alt="">
 
-@note To build OCCT for **Universal Windows Platform (UWP)** specify the path to toolchain file for cross-compiling <i>d:/occt/adm/templates/uwp.toolchain.config.cmake</i>.
+> **Note:** To build OCCT for **Universal Windows Platform (UWP)** specify the path to toolchain file for cross-compiling <i>d:/occt/adm/templates/uwp.toolchain.config.cmake</i>.
 Alternatively, if you are using CMake from the command line add options `-DCMAKE_SYSTEM_NAME=WindowsStore -DCMAKE_SYSTEM_VERSION=10.0`.
 Universal Windows Platform (UWP) is supported only on "Visual Studio 14 2015".
 File `CASROOT/samples/xaml/ReadMe.md` describes the building procedure of XAML (UWP) sample.
@@ -76,7 +75,7 @@ This message will appear after each pass of the process until all required varia
 The change of the state of some variables can lead to the appearance of new variables.
 The new variables appeared after the pass of the configuration process are highlighted with red color by CMake GUI tool.
 
-@note There is "grouped" option, which groups variables with a common prefix.
+> **Note:** There is "grouped" option, which groups variables with a common prefix.
 
 The following table gives the full list of environment variables used at the configuration stage:
 
@@ -131,7 +130,7 @@ The following table gives the full list of environment variables used at the con
 | INSTALL_TEST_CASES   | Boolean | Indicates whether non-regression OCCT test scripts should be installed into the installation directory |
 | INSTALL_DOC_Overview | Boolean | Indicates whether OCCT overview documentation should be installed into the installation directory |
 
-@note Only the forward slashes ("/") are acceptable in the CMake options defining paths.
+> **Note:** Only the forward slashes ("/") are acceptable in the CMake options defining paths.
 
 <h4><a id="build_cmake_3rdparty">3rd party search mechanism</a></h4>
 
@@ -144,7 +143,7 @@ The results of the search (achieved on the next pass of the configuration proces
 * `3RDPARTY_<PRODUCT>_INCLUDE_DIR` -- path to the directory containing a header file (e.g., <i>D:/3rdparty/tcltk-86-32/include</i>);
 * `3RDPARTY_<PRODUCT>_DLL_DIR` -- path to the directory containing a shared library (e.g., <i>D:/3rdparty/tcltk-86-32/bin</i>) This variable is only relevant to Windows platforms.
 
-@note Each library and include directory should be children of the product directory if the last one is defined.
+> **Note:** Each library and include directory should be children of the product directory if the last one is defined.
 
 The search process is as follows:
 
@@ -172,7 +171,7 @@ can be changed to
 
 During the configuration process the related variables (`3RDPARTY_FREETYPE_DLL_DIR`, `3RDPARTY_FREETYPE_INCLUDE_DIR` and `3RDPARTY_FREETYPE_LIBRARY_DIR`) will be filled with new found values.
 
-@note The names of searched libraries and header files are hard-coded.
+> **Note:** The names of searched libraries and header files are hard-coded.
 If there is the need to change their names, change appropriate CMake variables (edit CMakeCache.txt file or edit in cmake-gui in advance mode) without reconfiguration:
 `3RDPARTY_<PRODUCT>_INCLUDE` for include, `3RDPARTY_<PRODUCT>_LIB` for library and `3RDPARTY_<PRODUCT>_DLL` for shared library.
 
@@ -211,7 +210,7 @@ The directory structure is as follows:
     win32\vc10\bind - binary files (installed 3rdparties and occt)
               \libd - libraries (installed 3rdparties and occt)
 
-@note The above example is given for debug configuration.
+> **Note:** The above example is given for debug configuration.
 However, it is generally safe to use the same installation directory for the release build.
 In the latter case the contents of install directory will be enriched with subdirectories and files related to the release configuration.
 In particular, the binaries directory win64 will be expanded as follows:
@@ -291,7 +290,7 @@ or
 These project files are placed inside OCCT directory (in *adm* subfolder) and use relative paths, thus can be moved together with sources.
 The project files included in official distribution of OCCT are generated by this tool.
 
-@note If you have official distribution with project files included, you can use them directly without a need to call **genproj**.
+> **Note:** If you have official distribution with project files included, you can use them directly without a need to call **genproj**.
 
 **genproj** is a less flexible alternative to use of CMake build system (see [Link](#build_occt_win_cmake)), but still has some small features useful for OCCT development.
 
@@ -344,7 +343,7 @@ Click "Save" to store the specified configuration in *custom.bat* (Windows) or *
 
 Launch **genproj** to update content of *inc* folder and generate project files after changes in OCCT code affecting layout or composition of source files.
 
-@note To use **genproj** and **genconf** tools you need to have Tcl installed and accessible by `PATH`.
+> **Note:** To use **genproj** and **genconf** tools you need to have Tcl installed and accessible by `PATH`.
 If Tcl is not found, the tool may prompt you to enter the path to directory where Tcl can be found.
 
 ~~~~

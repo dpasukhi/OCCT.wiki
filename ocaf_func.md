@@ -3,8 +3,8 @@
 Let us describe the usage of the "Function Mechanism" of Open CASCADE Application Framework on a simple example.  
 This example represents a "nail" composed by a cone and two cylinders of different radius and height:  
 
-@image html ocaf_functionmechanism_wp_image003.png "A nail"
-@image latex ocaf_functionmechanism_wp_image003.png " A nail"
+![A nail](images/ocaf_functionmechanism_wp_image003.png)
+![A nail](images/ocaf_functionmechanism_wp_image003.png)
 
   These three objects (a cone and two cylinders) are  independent, 
   but the Function Mechanism makes them connected to each other and representing one object -- a nail.  

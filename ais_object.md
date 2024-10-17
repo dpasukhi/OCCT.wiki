@@ -30,9 +30,9 @@ public:
 `DEFINE_STANDARD_RTTI_INLINE()` macro will register the new class within the OCCT Run-Time Type Information (RTTI) system.
 This step is optional (you may skip it if you are not going to use methods like `Standard_Transient::DynamicType()` in application code), but it is a common practice while subclassing OCCT classes.
 
-The `AIS_InteractiveObject` interface defines only a couple of pure virtual methods - `@::Compute()` defining an object presentation and `@::ComputeSelection()` defining a selectable (pickable) volume.
+The `AIS_InteractiveObject` interface defines only a couple of pure virtual methods - `::Compute()` defining an object presentation and `::ComputeSelection()` defining a selectable (pickable) volume.
 Selection and presentation are two independent mechanisms in **AIS**. Presentation rendering is done with help of OpenGL or a similar low-level graphics library, while selection doesn't depend on a graphic driver at all.
-Providing an empty implementation of these two methods would be enough for adding the object to `AIS_InteractiveContext` (`@::Display())`, but obviously nothing will appear on the screen.
+Providing an empty implementation of these two methods would be enough for adding the object to `AIS_InteractiveContext` (`::Display())`, but obviously nothing will appear on the screen.
 
 <h2><a id="prs_builders">Presentation builders</a></h2>
 
@@ -78,7 +78,7 @@ theCtx->Display (aPrs, true);
   **0** is a default display mode, if not overridden by `AIS_InteractiveObject::SetDisplayMode()` or by `AIS_InteractiveContext::Display()`.
 
 For each supported display mode, the **Presentation Manager** creates a dedicated `Prs3d_Presentation` and stores it within the object itself as a list of presentations `PrsMgr_PresentableObject::Presentations()`.
-It is a good practice to reject unsupported display modes within `@::Compute()` method:
+It is a good practice to reject unsupported display modes within `::Compute()` method:
 
 ~~~~{.cpp}
 void MyAisObject::Compute (const Handle(PrsMgr_PresentationManager)& thePrsMgr,
@@ -100,8 +100,8 @@ Handle(MyAisObject) aPrs = new MyAisObject();
 theCtx->Display (aPrs, 100, -1, true);
 ~~~~
 
-The code above will display `MyAisObject` with display mode equal to 100, and after `@::Compute()` modifications nothing will be displayed on the screen.
-`AIS` will still create a presentation with specified display mode, but it will be empty - method `@::AcceptDisplayMode()` could be overridden to disallow even creation of an empty presentation:
+The code above will display `MyAisObject` with display mode equal to 100, and after `::Compute()` modifications nothing will be displayed on the screen.
+`AIS` will still create a presentation with specified display mode, but it will be empty - method `::AcceptDisplayMode()` could be overridden to disallow even creation of an empty presentation:
 
 ~~~~{.cpp}
 bool MyAisObject::AcceptDisplayMode (const Standard_Integer theMode) const
@@ -198,7 +198,7 @@ theCtx->CurrentViewer()->Redraw();
 
 <img src="images/ais_object_step1_highlight.png" alt="Highlighting by color (left) and highlighting by another display mode (right)." width="818" height=409px>
 
-In this particular use case we've used the method `AIS_InteractiveContext::HilightWithColor()` instead of `@::SetSelected()` - just because our object is not selectable yet and `@::SetSelected()` wouldn't work.
+In this particular use case we've used the method `AIS_InteractiveContext::HilightWithColor()` instead of `::SetSelected()` - just because our object is not selectable yet and `::SetSelected()` wouldn't work.
 Highlighted presentation appears on the screen with modulated color (see left screenshot above).
 Using a dedicated display mode for highlighting (right screenshot above) allows customizing presentation in selected / highlighted states.
 
@@ -280,7 +280,7 @@ There are also subclasses `Graphic3d_AspectFillArea3d` (triangles), `Graphic3d_A
 and `Graphic3d_AspectText3d` (text labels) defined as specializations for a specific primitive array type.
 These subclasses exist for historical reasons and are treated by renderers in exactly the same way.
 
-It is technically possible to create transient aspects directly within `@::Compute()` method like this:
+It is technically possible to create transient aspects directly within `::Compute()` method like this:
 
 ~~~~{.cpp}
 void MyAisObject::Compute (const Handle(PrsMgr_PresentationManager)& thePrsMgr,
@@ -297,7 +297,7 @@ void MyAisObject::Compute (const Handle(PrsMgr_PresentationManager)& thePrsMgr,
 ~~~~
 
 While this code would work as expected, but prevents further dynamic updates of presentation aspects without recomputing entire presentation.
-Instead, it is preferred taking attributes from `PrsMgr_PresentableObject::myDrawer` / `@::Attributes()` or storing custom attributes as class fields.
+Instead, it is preferred taking attributes from `PrsMgr_PresentableObject::myDrawer` / `::Attributes()` or storing custom attributes as class fields.
 `Prs3d_Drawer` defines a set of attributes used by `AIS` presentation builders, but the same parameters might be used by a custom builder as well.
 
 It is also preferred preallocating attributes in the class constructor.
@@ -462,13 +462,13 @@ but normal direction should be also aligned to triangulation winding rule.
 Graphic driver defines the front side of triangle using clockwise order of triangle nodes, and normal should be defined for a front side of triangle - e.g. it should be `gp::DZ()` in our case.
 After reversing vertex normal direction, cylinder looks exactly like when `Prs3d_ToolDisk` was used.
 
-Front / back face orientation might be displayed using different material based on `Graphic3d_Aspects::SetDistinguish()` flag and `@::FrontMaterial()` / `@::BackMaterial()` setup.
+Front / back face orientation might be displayed using different material based on `Graphic3d_Aspects::SetDistinguish()` flag and `::FrontMaterial()` / `::BackMaterial()` setup.
 
 <h2><a id="ais_selection">Computing selection</a></h2>
 In the first part of the tutorial we have created a custom `AIS` object `MyAisObject` computing presentation by implementing the `PrsMgr_PresentableObject::Compute()` interface.
 In this part we will extend our object with interactive capabilities and make it selectable through implementing `SelectMgr_SelectableObject` interface.
 
-Let's do the first step and put into `@::ComputeSelection()` method some logic.
+Let's do the first step and put into `::ComputeSelection()` method some logic.
 This method should fill in the `SelectMgr_Selection` argument with `SelectMgr_SensitiveEntity` entities defining selectable elements - triangulations, polylines, points and their composition.
 `Select3D_SensitiveBox` is probably the simplest way to define selectable volume - by it's bounding box:
 
@@ -538,7 +538,7 @@ Selection is computed independently from presentation, so that they don't have t
 But inconsistency between presentation and selection might confuse a user, when he will not be able to pick an object clearly displayed under the mouse cursor.
 These issues might happen, for example, when selection uses tessellated representation of the same geometry computed with different parameters (different number of subdivisions, or different deflection parameters).
 
-As in case of `@::Compute()`, it makes sense defining some enumeration of **selection modes** supported by specific object and reject unsupported ones to avoid unexpected behavior:
+As in case of `::Compute()`, it makes sense defining some enumeration of **selection modes** supported by specific object and reject unsupported ones to avoid unexpected behavior:
 
 ~~~~{.cpp}
 void MyAisObject::ComputeSelection (const Handle(SelectMgr_Selection)& theSel,
@@ -593,7 +593,7 @@ protected:
 ~~~~
 
 `SelectMgr_EntityOwner` doesn't define any pure virtual methods, and can be instanced straight ahead, like it was done within `MyAisObject::ComputeSelection()` implementation above.
-Let's revert usage of a dedicated display mode for highlighting (remove `SetHilightMode()` in `MyAisObject` constructor) and use our new class `MyAisOwner` within `@::ComputeSelection():`
+Let's revert usage of a dedicated display mode for highlighting (remove `SetHilightMode()` in `MyAisObject` constructor) and use our new class `MyAisOwner` within `::ComputeSelection():`
 
 ~~~~{.cpp}
 MyAisObject::MyAisObject()
@@ -796,7 +796,7 @@ We wouldn't describe these advanced techniques here in detail - let's just summa
   and managed by `SelectMgr_EntityOwner::HilightWithColor()`.
   - Example: `StdSelect_BRepOwner` for selection of sub-shapes.
 - Custom highlight presentation stored within Interactive Object itself
-  (see `SelectMgr_SelectableObject::GetHilightPresentation()` / `@::GetSelectPresentation()` methods).
+  (see `SelectMgr_SelectableObject::GetHilightPresentation()` / `::GetSelectPresentation()` methods).
   - Filled in by `SelectMgr_EntityOwner::HilightWithColor()`
     with `SelectMgr_SelectableObject::IsAutoHilight()` turned ON.<br>
     Example: `AIS_PointCloud`.
@@ -813,7 +813,7 @@ The number of options looks overwhelming but in general, it is better to stick t
 <h2><a id="mouse_click">Mouse click</a></h2>
 
 Dynamic highlighting is only one of scenarios where `SelectMgr_EntityOwner` could be useful.
-Another feature is an interface for handling a mouse click `SelectMgr_EntityOwner` `@::HandleMouseClick()`.
+Another feature is an interface for handling a mouse click `SelectMgr_EntityOwner` `::HandleMouseClick()`.
 
 This interface is useful for defining some user interface elements like buttons, and most likely your application will use a more comprehensive GUI framework for this purpose instead of `AIS`.
 But let's have some fun and make our object to change a color on each mouse click:
